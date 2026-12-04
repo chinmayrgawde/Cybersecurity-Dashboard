@@ -36,3 +36,5 @@ Targeted Defense Hardening: Identifies recurring attack vectors and vulnerable s
 Executive Risk Reporting: Translates complex security telemetry into clear, audit-ready visuals for leadership reviews and compliance reporting.
 
 # Screenshort/Demo
+![Dashboard Preview](https://github.com/chinmayrgawde/Cybersecurity-Dashboard/blob/main/Cybersecurity%20SS1.PNG)
+![Dashboard Preview](https://github.com/chinmayrgawde/Cybersecurity-Dashboard/blob/main/Cybersecurity%20SS2.PNG)
